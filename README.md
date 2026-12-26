@@ -2,7 +2,7 @@
 
 The Homebrew tap for Metarein's Mac app: the cask and the signed, notarized app beside it. It needs macOS 14 or later.
 
-    brew install --cask metarein-hosted/tap/metarein
+    brew install --cask metarein-ai/tap/metarein
 
 Update it with `brew update && brew upgrade --cask metarein`.
 
