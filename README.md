@@ -1,7 +1,9 @@
-# Metarein for Mac, for our team
+# Metarein for Mac
 
-Our own Homebrew tap: the cask and the signed app beside it. Private; whoever can read our main repository can read this one.
+The Homebrew tap for Metarein's Mac app: the cask and the signed, notarized app beside it. It needs macOS 14 or later.
 
     brew install --cask claimjumper-ai/tap/metarein
 
-A new version: replace the ZIP by the signed and notarized one, named `Metarein-<version>.zip`, and set `version` and `sha256` in `Casks/metarein.rb`, all in one commit. People get it with `brew update && brew upgrade --cask metarein`.
+Update it with `brew update && brew upgrade --cask metarein`.
+
+For whoever publishes a new version: put the new ZIP here as `Metarein-<version>.zip` in place of the old one, and set `version` and `sha256` in `Casks/metarein.rb`, all in one commit.
