@@ -1,6 +1,6 @@
 cask "metarein" do
-  version "2027.1.2.1"
-  sha256 "880462aef873840d7be0741c6894982797cd9c221a340d0aef47bc6e3faedd5d"
+  version "2027.1.2.2"
+  sha256 "1212ec781ba2976eb74a3082fc0c9d264637478c5011e4869b4a89781586edda"
 
   # The signed ZIP lies in this tap.
   url "file://#{File.expand_path("..", __dir__)}/Metarein-#{version}.zip"
